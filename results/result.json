@@ -1,0 +1,17 @@
+{
+ "name": "fus4_futr3d",
+ "group": "P4_FUSION3D",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, above the wrong-frame reference",
+ "metric": "val mAP (3 classes, centre distance < 1 m)",
+ "value": 0.8337,
+ "chance": 0.0002,
+ "first10_loss": 2.71047,
+ "last10_loss": 1.07801,
+ "gpu_h": 0.145,
+ "gpu": "1",
+ "seed": 777,
+ "date": "2026-12-29 21:25",
+ "notes": "FUTR3D (Chen et al. 2023): learned 3D reference points sample every sensor, features joined per query, references refined layer by layer; class AP [0.926, 0.763, 0.812]; with the image of another frame 0.3289; 10000 steps, batch 8; LiDAR only, same steps 0.8370 [0.936, 0.805, 0.769] (information, not part of the verdict); peak VRAM 2.3 GiB; seed 777"
+}
